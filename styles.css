@@ -76,21 +76,6 @@ body {
     flex-direction: column;  
 }
 
-.info-box .share-box {
-    margin-left: 6rem;
-}
-
-.share-btn {
-  cursor: pointer;
-}
-
-.share-box {
-  display: none;
-}
-
-.share-box.active {
-  display: flex;
-}
 
 
 
